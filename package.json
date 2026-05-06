@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@types/node": "^24.0.3",
+    "iso_8583": "^2.6.7",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.1.6"
+  }
+}
